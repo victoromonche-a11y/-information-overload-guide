@@ -11,7 +11,7 @@ That is Information Overload.
 This guide is not full of theory. It is a simple 7-day system to help you:
 
 - Know what to read and what to ignore
-- Avoid scams that eat Kenyans' money every day
+- Avoid scams that steal people's money every day
 - Focus on one thing until you finish it
 
 **How to read this guide:**
