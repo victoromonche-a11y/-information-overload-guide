@@ -1,6 +1,8 @@
 site:
   title: Information Overload Guide
   structure:
-    - type: page
-      title: Welcome
-      path: README.md
+    - key: info-overload-guide
+      title: Information Overload Guide
+      path: info-overload-guide
+      content:
+        directory: ./
