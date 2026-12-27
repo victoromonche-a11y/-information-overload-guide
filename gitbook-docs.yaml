@@ -1,4 +1,5 @@
 site:
+  title: Information Overload Guide
   structure:
     - title: Welcome
       path: README.md
