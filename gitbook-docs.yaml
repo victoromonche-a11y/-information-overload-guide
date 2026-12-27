@@ -1,7 +1,6 @@
 site:
   title: Information Overload Guide
   structure:
-    - group: Guide
-      pages:
-        - title: Welcome
-          path: README.md
+    - type: page
+      title: Welcome
+      path: README.md
