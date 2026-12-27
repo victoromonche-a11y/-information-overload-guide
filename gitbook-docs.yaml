@@ -1,0 +1,8 @@
+site:
+  structure:
+    - type: space
+      key: information-overload-guide
+      title: Information Overload Guide
+      path: information-overload-guide
+      content:
+        directory: ./
