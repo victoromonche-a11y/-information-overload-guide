@@ -12,5 +12,5 @@ Your mind is like a room. If you let everyone enter, it becomes dirty. From toda
 
 Start tomorrow morning with Day 1 of your 7-Day Plan.
 
-You got this.Conclusion - You Are In Control
+You got this.
 
