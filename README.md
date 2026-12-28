@@ -23,6 +23,6 @@ Ready? Go to Page 2: How to Filter News.
 
 - [Page 2: How to Filter News](how-to-filter-news.md)
 - [Page 3: How to Avoid Scams](how-to-avoid-scams.md)
-- [Page 4: How to Focus](how-to-focus.md)
-- [Page 5: Your 7-Day Plan](your-7-day-plan.md)
-- [Page 6: Conclusion](conclusion.md)
+- [Page 4: How to Focus](How-to-focus.html)
+- [Page 5: 7-Day Plan](7-day-plan.html)
+- [Page 6: Conclusion](Conclusion.html)
